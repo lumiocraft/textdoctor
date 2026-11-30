@@ -7,7 +7,7 @@ name = "textdoctor"
 version = "0.1.0"
 description = "Find out why a text or CSV file looks wrong, then fix it: wrong encodings, mojibake, invisible characters, broken CSV dialects."
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [{ name = "Lumio" }]
 keywords = ["encoding", "mojibake", "csv", "unicode", "arabic", "rtl", "cli"]

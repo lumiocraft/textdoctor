@@ -1,5 +1,11 @@
 # textdoctor
 
+<p align="center">
+  <a href="https://github.com/lumiocraft/lumio-textdoctor/actions/workflows/ci.yml"><img src="https://github.com/lumiocraft/lumio-textdoctor/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/lumiocraft/lumio-textdoctor" alt="License"></a>
+  <a href="https://github.com/lumiocraft/lumio-textdoctor/releases/latest"><img src="https://img.shields.io/github/v/release/lumiocraft/lumio-textdoctor" alt="Release"></a>
+</p>
+
 Find out why a text or CSV file looks wrong, then fix it.
 
 One command tells you which encoding a file is really in, whether its text was decoded with the wrong code page, which invisible characters are hiding in it, and whether the "CSV" is actually a table. Add `--fix` and it writes a clean UTF-8 copy.
