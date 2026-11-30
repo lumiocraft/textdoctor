@@ -1,0 +1,4 @@
+first line is fine
+second line has a zero width space​ here
+third line ends with a right-to-left override‮
+fourth line pads a column with a non-breaking space
