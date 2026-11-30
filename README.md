@@ -34,7 +34,7 @@ examples/students-mojibake.csv
 No dependencies, Python 3.8 or newer.
 
 ```console
-$ pip install git+https://github.com/botyoiu852/lumio-textdoctor.git
+$ pip install git+https://github.com/lumiocraft/lumio-textdoctor.git
 ```
 
 Or run it from a checkout:

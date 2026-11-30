@@ -20,8 +20,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/botyoiu852/lumio-textdoctor"
-Issues = "https://github.com/botyoiu852/lumio-textdoctor/issues"
+Homepage = "https://github.com/lumiocraft/lumio-textdoctor"
+Issues = "https://github.com/lumiocraft/lumio-textdoctor/issues"
 
 [project.scripts]
 textdoctor = "textdoctor.cli:main"
