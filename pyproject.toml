@@ -19,6 +19,10 @@ classifiers = [
     "Topic :: Text Processing",
 ]
 
+[project.urls]
+Homepage = "https://github.com/botyoiu852/lumio-textdoctor"
+Issues = "https://github.com/botyoiu852/lumio-textdoctor/issues"
+
 [project.scripts]
 textdoctor = "textdoctor.cli:main"
 
