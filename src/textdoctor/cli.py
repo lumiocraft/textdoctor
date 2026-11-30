@@ -118,7 +118,7 @@ def inspect_file(path: Path, args) -> FileReport:
                 path if args.in_place else path.with_name(path.stem + ".fixed" + path.suffix)
             )
             try:
-                target.write_text(repaired_text, encoding="utf-8", newline="")
+                target.write_bytes(repaired_text.encode("utf-8"))
                 report.wrote = str(target)
             except OSError as error:
                 report.problems.append("could not write %s: %s" % (target, error))
