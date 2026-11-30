@@ -105,7 +105,16 @@ def summarize(hits):
     counts = {}
     for hit in hits:
         key = hit.describe()
-        entry = counts.setdefault(key, {"name": hit.name, "codepoint": "U+%04X" % hit.codepoint, "count": 0, "first": hit})
+        entry = counts.setdefault(
+            key,
+            {
+                "name": hit.name,
+                "codepoint": "U+%04X" % hit.codepoint,
+                "count": 0,
+                "first_line": hit.line,
+                "first_column": hit.column,
+            },
+        )
         entry["count"] += 1
     return list(counts.values())
 

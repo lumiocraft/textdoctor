@@ -95,14 +95,18 @@ $ textdoctor examples/hidden-chars.txt --json
     "encoding": "utf-8",
     "encoding_reason": "valid UTF-8, no byte order mark",
     "bom": "",
-    "mojibake": { "fixed": false, "wrong_codepage": "", "sequences_before": 0 },
+    "mojibake": {
+      "fixed": false,
+      "wrong_codepage": "",
+      "sequences_before": 0
+    },
     "invisible": {
       "total": 3,
       "bidi_controls": 1,
       "by_character": [
-        { "name": "zero width space", "codepoint": "U+200B", "count": 1 },
-        { "name": "right-to-left override", "codepoint": "U+202E", "count": 1 },
-        { "name": "non-breaking space", "codepoint": "U+00A0", "count": 1 }
+        { "name": "zero width space", "codepoint": "U+200B", "count": 1, "first_line": 2, "first_column": 35 },
+        { "name": "right-to-left override", "codepoint": "U+202E", "count": 1, "first_line": 3, "first_column": 46 },
+        { "name": "non-breaking space", "codepoint": "U+00A0", "count": 1, "first_line": 4, "first_column": 26 }
       ]
     },
     "digits_normalized": 0,
@@ -138,7 +142,7 @@ $ textdoctor examples/hidden-chars.txt --json
 $ PYTHONPATH=src python3 -m unittest discover -s tests
 ```
 
-31 tests, standard library only: mojibake round trips through Windows-1252 and Windows-1256, encoding detection with and without BOMs, delimiter detection, ragged rows, invisible characters, and the CLI end to end including exit codes.
+32 tests, standard library only: mojibake round trips through Windows-1252 and Windows-1256, encoding detection with and without BOMs, delimiter detection, ragged rows, invisible characters, and the CLI end to end including exit codes.
 
 ## License
 

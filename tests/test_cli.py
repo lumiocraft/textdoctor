@@ -72,6 +72,15 @@ class CliTest(unittest.TestCase):
         self.assertEqual(report["csv"]["delimiter"], ";")
         self.assertTrue(report["problems"])
 
+    def test_json_output_is_serializable_with_invisible_characters(self):
+        path = self.dir / "hidden.txt"
+        path.write_text("a\u200bb\u202e", encoding="utf-8")
+        code, output = self.run_cli(str(path), "--json")
+        self.assertEqual(code, 0)
+        report = json.loads(output)[0]
+        self.assertEqual(report["invisible"]["total"], 2)
+        self.assertEqual(report["invisible"]["by_character"][0]["first_column"], 2)
+
     def test_missing_file_exits_two(self):
         code, output = self.run_cli(str(self.dir / "nope.txt"))
         self.assertEqual(code, 2)
