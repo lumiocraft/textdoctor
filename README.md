@@ -37,7 +37,7 @@ examples/students-mojibake.csv
 
 ## Install
 
-No dependencies, Python 3.8 or newer.
+No dependencies, Python 3.9 or newer.
 
 ```console
 $ pip install git+https://github.com/lumiocraft/lumio-textdoctor.git
