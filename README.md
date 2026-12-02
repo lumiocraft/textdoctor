@@ -1,9 +1,9 @@
 # textdoctor
 
 <p align="center">
-  <a href="https://github.com/lumiocraft/lumio-textdoctor/actions/workflows/ci.yml"><img src="https://github.com/lumiocraft/lumio-textdoctor/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/lumiocraft/lumio-textdoctor?color=555555" alt="License"></a>
-  <a href="https://github.com/lumiocraft/lumio-textdoctor/releases/latest"><img src="https://img.shields.io/github/v/release/lumiocraft/lumio-textdoctor?color=555555" alt="Release"></a>
+  <a href="https://github.com/lumiocraft/textdoctor/actions/workflows/ci.yml"><img src="https://github.com/lumiocraft/textdoctor/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/lumiocraft/textdoctor?color=555555" alt="License"></a>
+  <a href="https://github.com/lumiocraft/textdoctor/releases/latest"><img src="https://img.shields.io/github/v/release/lumiocraft/textdoctor?color=555555" alt="Release"></a>
 </p>
 
 Find out why a text or CSV file looks wrong, then fix it.
@@ -27,6 +27,22 @@ examples/students-mojibake.csv
                 - 1 row with a different number of columns than the rest
 ```
 
+## What it looks like
+
+Each image is a rendered card of the tool's real output, produced by running it on the files in `examples/`. Nothing is edited.
+
+Invisible and reordering characters:
+
+![textdoctor on hidden-chars.txt](docs/images/hidden-chars.png)
+
+A CSV saved as cp1256:
+
+![textdoctor on students-cp1256.csv](docs/images/cp1256-csv.png)
+
+A CSV that was decoded with the wrong code page and repaired:
+
+![textdoctor on students-mojibake.csv](docs/images/mojibake-csv.png)
+
 ## The problems it is built for
 
 - **Mojibake.** UTF-8 bytes read as Windows-1252 or Windows-1256: `أحمد` becomes `Ø£ØÙ…Ø¯`, `café` becomes `cafÃ©`. The data is still there, just interpreted with the wrong table.
@@ -40,7 +56,7 @@ examples/students-mojibake.csv
 No dependencies, Python 3.9 or newer.
 
 ```console
-$ pip install git+https://github.com/lumiocraft/lumio-textdoctor.git
+$ pip install git+https://github.com/lumiocraft/textdoctor.git
 ```
 
 Or run it from a checkout:
