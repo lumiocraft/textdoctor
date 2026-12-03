@@ -9,7 +9,7 @@ description = "Find out why a text or CSV file looks wrong, then fix it: wrong e
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Lumio" }]
+authors = [{ name = "Lumiocraft" }]
 keywords = ["encoding", "mojibake", "csv", "unicode", "arabic", "rtl", "cli"]
 classifiers = [
     "Environment :: Console",
@@ -20,8 +20,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/lumiocraft/lumio-textdoctor"
-Issues = "https://github.com/lumiocraft/lumio-textdoctor/issues"
+Homepage = "https://github.com/lumiocraft/textdoctor"
+Issues = "https://github.com/lumiocraft/textdoctor/issues"
 
 [project.scripts]
 textdoctor = "textdoctor.cli:main"
